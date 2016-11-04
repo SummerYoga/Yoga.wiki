@@ -1,4 +1,5 @@
 [瑜伽教练班毕业论文](/SummerYoga/Yoga/wiki)
+- [前言](/SummerYoga/Yoga/wiki/前言)
 - [瑜伽八分支](/SummerYoga/Yoga/wiki/瑜伽八分支)
   - [一、持戒](/SummerYoga/Yoga/wiki/一、持戒)
   - [二、内修](/SummerYoga/Yoga/wiki/二、内修)

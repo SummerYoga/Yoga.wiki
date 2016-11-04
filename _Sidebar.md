@@ -1,2 +1,2 @@
-- [瑜伽教练班毕业论文](/SummerYoga/Yaga/wiki)
-- [瑜伽八分支](/SummerYoga/Yaga/wiki/瑜伽八分支)
+- [瑜伽教练班毕业论文](/SummerYoga/Yoga/wiki)
+- [瑜伽八分支](/SummerYoga/Yoga/wiki/瑜伽八分支)

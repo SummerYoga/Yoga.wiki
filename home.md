@@ -1,4 +1,1 @@
-这是我瑜伽教练班的毕业论文。
-
-作者：曾沙  
-时间：2016年8月
+Welcome to the Summer-Yoga wiki!
